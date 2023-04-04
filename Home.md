@@ -1,4 +1,4 @@
-Welcome to the ASO!
+## Welcome to the ASO!
 
 ## What is the ASO?
 
