@@ -1,1 +1,32 @@
-![giphy](https://user-images.githubusercontent.com/54447582/229912508-1db2bf2f-7308-4dd4-8167-e3bf2c9493dc.gif)
+### Structure:
+* Views:
+   * GUI
+       * GUI.py
+   * SettingsView
+       * sections/_settings.py
+   * Menu
+       * sections/menu.py
+* Sections:
+   * MusicTrack
+       * sections/music_track.py
+* Animation:
+   * Tornado
+       * animations/tornado.py           
+   * Wave
+       * animations/wave.py
+   * Chaos
+       * animations/confusion.py
+* Settings figures:
+   * Settings
+   * AnimationFactory:
+       * RandomColorModeFactory
+       * SingleColorModeFactory
+       * GradientModeFactory
+* Physics:
+   * PhysicsSprite
+       * assets/PhysicsSprite.py
+   * PhysicsSimulation
+       * assets/physics.py
+* Tests:
+   * MyFiguresCase
+       * figures_test.py
